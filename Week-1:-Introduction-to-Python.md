@@ -31,8 +31,9 @@ False
 ## Object Types
 We've already encountered two different types in Python, strings and integers.
 * Strings
+Strings are blah.
   ```python
-  "hello world
+  "hello world"
   ```
 * Integers
   ```python
