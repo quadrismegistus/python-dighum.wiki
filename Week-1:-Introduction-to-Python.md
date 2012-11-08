@@ -62,7 +62,7 @@ True
 
 ## Non-primitive data types
 There are two main types of data that are non-primitive, i.e. composed of primitive types: lists and dictionaries.
-* **Lists** are sequences of data.
+* **Lists** are sequences of data. They are as useful and as generalizable as the word implies: lists can list files in a directory, words in a text, nodes in a graph, anything. Lists preserve the order of their elements.
 ```python
 >>> my_list = [1, 2, "red", "blue"]
 >>> print my_list
@@ -79,4 +79,15 @@ There are two main types of data that are non-primitive, i.e. composed of primit
 [0, 1]
 >>> print my_list[-2:-1]  # print a sub-list starting at the second to last element, and ending at the last element but without including it
 ['red']
+>>> my_list.sort()  # Lists can be sorted.
+>>> print my_list
+[0, 1, 'blue', 'red']  # Numbers come before strings
+```
+* **Dictionaries** map keys to values, such as headwords to definitions, or a word to the number of times it appears in a text. They are unsorted, as opposed to the list.
+```python
+>>> my_dictionary = {}
+>>> my_dictionary['apple'] = 'A delicious red fruit'
+>>> my_dictionary['blue'] = 'A color'
+>>> print my_dictionary['apple']
+'A delicious red fruit'
 ```
