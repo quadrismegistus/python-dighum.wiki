@@ -106,3 +106,31 @@ else:          # if neither of the two above tests were true...
 
 a is greater than 0
 ```
+* **Loops** execute code until some condition is met. There are two basic kinds of loops in python, "for" loops and "while" loops.
+```python
+>>> my_list = [0, 1, "red", "blue"]
+>>> for item in my_list:
+	print "Here's an item in my list:",item
+
+Here's an item in my list: 1
+Here's an item in my list: 2
+Here's an item in my list: blue
+Here's an item in my list: red
+```
+```python
+>>> n=0
+>>> while n<10:
+	print "n is now",n
+	n+=1
+
+n is now 0
+n is now 1
+n is now 2
+n is now 3
+n is now 4
+n is now 5
+n is now 6
+n is now 7
+n is now 8
+n is now 9
+```
