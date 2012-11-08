@@ -27,3 +27,15 @@ True
 >>> a == 3
 False
 ```
+
+## Object Types
+We've already encountered two different types in Python, strings and integers.
+* Strings
+  ```python
+  "hello world
+  ```
+* Integers
+  ```python
+  1
+  2
+  ```
