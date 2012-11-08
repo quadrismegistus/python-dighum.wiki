@@ -91,3 +91,18 @@ There are two main types of data that are non-primitive, i.e. composed of primit
 >>> print my_dictionary['apple']
 'A delicious red fruit'
 ```
+
+## Control flow
+In every programming language, there are various ways to control the "flow" of instructions that are executed. The most common are by "choice" and by "loops":
+* **Choice [If-then-(else)]** is the most basic way to control the flow of a program.
+```python
+>>> a = 5
+>>> if a > 0:  # if a is greater than 0, run all code indented below this line
+	print "a is greater than 0"
+elif a==0:     # if a is not greater than 0, but is instead equal to 0...
+	print "a is exactly 0"
+else:          # if neither of the two above tests were true...
+	print "a must be less than 0"
+
+a is greater than 0
+```
