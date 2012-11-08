@@ -38,7 +38,7 @@ We've already encountered two different types in Python, strings and integers.
 * **Strings** are anything made up of graphemes, including numbers. The string "10" is distinct from the integer 10.
 ```python
 >>> print "This is a string. 12345."
-This is a string.
+This is a string. 12345.
 >>> "10" == 10
 False
 ```
