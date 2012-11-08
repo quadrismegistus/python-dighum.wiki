@@ -7,7 +7,8 @@ But in either case, I recommend installing the latest version of Python 2.x: htt
 # Say hello
 It's tradition that your first program in a new language is to say hello to the world:
 ```python
-print hello world```
+print hello world
+```
 
 # Variables
 Blah
