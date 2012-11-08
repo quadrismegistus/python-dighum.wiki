@@ -5,14 +5,14 @@ In the first week we learned the basic syntax of Python.
 * Boot up IDLE.
 
 ## Say hello
-It's tradition that your first program in a new language is to say hello to the world. Type into IDLE:
+It's tradition that your first program in a new language says hello to the world. Type into IDLE:
 ```python
 >>> print "hello world"
 hello world
 ```
 
 ## Variables
-We learned how to store things. Use the "=" operator to _assign_ values to variables.
+Use the "=" operator to _assign_ values to variables.
 ```python
 >>> a = 5
 >>> b = 3
@@ -30,13 +30,15 @@ False
 
 ## Object Types
 We've already encountered two different types in Python, strings and integers.
-* Strings
-Strings are blah.
-  ```python
-  "hello world"
-  ```
-* Integers
+* **Integers** are self-explanatory.
 ```python
-1
+>>> 5 - 3
 2
+```
+* **Strings** are anything made up of graphemes, including numbers. The string "10" is distinct from the integer 10.
+```python
+>>> print "This is a string. 12345."
+This is a string.
+>>> "10" == 10
+False
 ```
