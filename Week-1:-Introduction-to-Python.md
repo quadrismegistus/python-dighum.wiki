@@ -31,12 +31,19 @@ True
 ```
 
 
-## Primitive Object Types
-Primitive types of data include integers and strings, but also floats.
+## Primitive data types
+Primitive types of data include integers and strings, but also floats. A primitive type of data is atomistic, and not made up of other types.
 * **Integers** are self-explanatory.
 ```python
 >>> 5 - 3
 2
+```
+* **Floats** are floating-point decimal numbers (the computer's way of representing a Real number).
+```python
+>>> 3.1 == 3
+False
+>>> 3.0 == 3
+True
 ```
 * **Strings** are anything made up of graphemes, including numbers. The string "10" is distinct from the integer 10.
 ```python
@@ -52,10 +59,24 @@ False
 >> True != False
 True
 ```
-* **Floats** are floating-point decimal numbers (the computer's way of representing a Real number).
+
+## Non-primitive data types
+There are two main types of data that are non-primitive, i.e. composed of primitive types: lists and dictionaries.
+* **Lists** are sequences of data.
 ```python
->>> 3.1 == 3
-False
->>> 3.0 == 3
-True
+>>> my_list = [1, 2, "red", "blue"]
+>>> print my_list
+[1, 2, 'red', 'blue']
+>>> print my_list[0]  # print the first item in the list
+1
+>>> print my_list[1]  # print the second item in the list
+2
+>>> print my_list[-1]  # print the last item in the list
+'blue'
+>>> print my_list[-2]  # print the second-to-last item in the list
+'red'
+>>> print my_list[0:2] # print a sub-list starting at element 0, and ending at element 2 but without including it
+[0, 1]
+>>> print my_list[-2:-1]  # print a sub-list starting at the second to last element, and ending at the last element but without including it
+['red']
 ```
