@@ -8,7 +8,14 @@ In the first week we learned the basic syntax of Python.
 It's tradition that your first program in a new language is to say hello to the world. Type into IDLE:
 ```python
 >>> print "hello world"
+hello world
 ```
 
-# Variables
-Blah
+## Variables
+We learned how to store things.
+```python
+>>> a = 5
+>>> b = 3
+>>> print a + b
+8
+```
