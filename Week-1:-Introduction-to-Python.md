@@ -12,10 +12,18 @@ hello world
 ```
 
 ## Variables
-We learned how to store things.
+We learned how to store things. Use the "=" operator to _assign_ values to variables.
 ```python
 >>> a = 5
 >>> b = 3
 >>> print a + b
 8
+```
+
+Use the "==" operator to _test equality_ of variables.
+```python
+>>> a == 5
+True
+>>> a == 3
+False
 ```
