@@ -36,7 +36,7 @@ Strings are blah.
   "hello world"
   ```
 * Integers
-  ```python
-  1
-  2
-  ```
+```python
+1
+2
+```
