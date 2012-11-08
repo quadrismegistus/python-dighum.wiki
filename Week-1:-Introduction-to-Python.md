@@ -20,16 +20,19 @@ Use the "=" operator to _assign_ values to variables.
 8
 ```
 
-Use the "==" operator to _test equality_ of variables.
+Use the "==" operator to _test the equality_ of variables. (And "!=" to test their inequality.)
 ```python
->>> a == 5
+>>> a == 5    # is a equal to 5?
 True
 >>> a == 3
 False
+>>> a != 3    # is a not equal to 3?
+True
 ```
 
-## Object Types
-We've already encountered two different types in Python, strings and integers.
+
+## Primitive Object Types
+Primitive types of data include integers and strings, but also floats.
 * **Integers** are self-explanatory.
 ```python
 >>> 5 - 3
@@ -41,4 +44,18 @@ We've already encountered two different types in Python, strings and integers.
 This is a string. 12345.
 >>> "10" == 10
 False
+```
+* **Boolean** values are Truth and Falsity themselves.
+```python
+>> True == False
+False
+>> True != False
+True
+```
+* **Floats** are floating-point decimal numbers (the computer's way of representing a Real number).
+```python
+>>> 3.1 == 3
+False
+>>> 3.0 == 3
+True
 ```
