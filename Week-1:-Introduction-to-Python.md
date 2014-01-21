@@ -76,12 +76,12 @@ There are two main types of data that are non-primitive, i.e. composed of primit
 >>> print my_list[-2]  # print the second-to-last item in the list
 'red'
 >>> print my_list[0:2] # print a sub-list starting at element 0, and ending at element 2 but without including it
-[0, 1]
+[1, 2]
 >>> print my_list[-2:-1]  # print a sub-list starting at the second to last element, and ending at the last element but without including it
 ['red']
 >>> my_list.sort()  # Lists can be sorted.
 >>> print my_list
-[0, 1, 'blue', 'red']  # Numbers come before strings
+[1, 2, 'blue', 'red']  # Numbers come before strings
 ```
 * **Dictionaries** map keys to values, such as headwords to definitions, or a word to the number of times it appears in a text. They are unsorted, as opposed to the list.
 ```python
