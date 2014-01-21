@@ -1,7 +1,7 @@
 In the first week we learned the basic syntax of Python.
 
 ## Getting set up
-* If you have a Mac, you have Python. If you have Windows, you don't. But in either case, I recommend installing the latest version of Python 2.x: [http://python.org/download/]. This way, you'll also have "IDLE", an "integrated development environment" (IDE) for Python that makes it easy to write and execute Python code interactively.
+* Please install Python by downloading and installing the version for your operating system (Windows or Mac). You can do that here: [http://www.python.org/download/releases/2.7.6/]
 * Boot up IDLE.
 
 ## Say hello
