@@ -1,4 +1,4 @@
-## Preparing texts to play well with Python: encoding
+
 
 If you have a DH project in mind, you probably already have an idea of which texts you'll want to study. This group of texts to analyze is called a **corpus**; librarians, linguists, and lots of other researchers have been using corpora for years to analyze large amounts of (usually textual) data. (Some famous examples can be found [here](http://corpus.byu.edu/coha/), [here](http://www.natcorp.ox.ac.uk/), and [here](http://www.google.com/books).)
 
