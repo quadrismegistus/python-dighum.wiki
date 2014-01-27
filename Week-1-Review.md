@@ -9,7 +9,7 @@ my_dictionary = {"to":2, "be":2, "or":1, "not":1}
 ```
 
 Here's how we counted the words in a micro-text.
-```
+```python
 # We start with our text as a string
 text = "to be or not to be"
 
