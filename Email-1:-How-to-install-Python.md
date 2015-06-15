@@ -17,7 +17,7 @@
 ***
 
 3) Look over the Python syntax primer and, if you want, follow along in IDLE. We'll go through this on Thursday:
-* Python Syntax Primer: https://github.com/quadrismegistus/python-dighum/wiki/Week-1:-Introduction-to-Python
+* Python Syntax Primer: https://github.com/quadrismegistus/python-dighum/wiki/Syntax-Primer
 
 ***
 
